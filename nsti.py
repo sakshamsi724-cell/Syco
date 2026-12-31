@@ -236,8 +236,7 @@
 # rows=[
 #     ["Name","Age","City","country"],
 #     ["Arrya",18,"Delhi","India"],
-#     ["jass",19,'katmandu',"srilanka"]
-# ]
+#     ["jass",19,'katmandu',"srilanka"]]
 
 # with open('people.cvs','w') as file:
 #     writer=csv.writer(file)
@@ -249,8 +248,7 @@
 #         print(file)
     
 
-
-
+ 
 
 
 
